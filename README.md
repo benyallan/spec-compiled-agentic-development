@@ -1,4 +1,5 @@
 # SCAD — Spec-Compiled Agentic Development
+[![DOI](https://zenodo.org/badge/github/1473807772.svg)](https://doi.org/10.5281/zenodo.24574573)
 
 🌐 **Language / Idioma:** **English** | [Português (Especificação Completa)](./scad_spec_compiled_agentic_development.md)
 
