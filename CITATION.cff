@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "SCAD — Spec-Compiled Agentic Development"
+message: "If you use or adapt SCAD in your software engineering workflows, articles, or tools, please cite it using the metadata from this file."
+type: methodology
+authors:
+  - family-names: "Allan"
+    given-names: "Beny"
+version: "1.0.0"
+doi: "10.5281/zenodo.24574573"
+date-released: "2026-11-26"
+license: "Apache-2.0"
+repository-code: "https://github.com/benyallan/spec-compiled-agentic-development"
+abstract: "An end-to-end deterministic software engineering methodology designed to eliminate context divergence, hallucinations, integration conflicts, and token waste in multi-agent AI software development workflows."
+keywords:
+  - "agentic-workflows"
+  - "spec-driven-development"
+  - "context-engineering"
+  - "ai-software-engineering"
+  - "semantic-minification"
+  - "multi-agent-systems"
